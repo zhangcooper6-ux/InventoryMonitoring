@@ -1,0 +1,213 @@
+app_name: Inventory Reconciliation Platform
+debug: true
+port: 8300
+db:
+  host: ''  # TODO: 填入实际数据库地址
+  port: 3306
+  user: ''  # TODO: 填入实际数据库账号
+  password: ''  # TODO: 填入实际值（请勿提交真实凭据）
+  db_name: inventory_reconcile
+  pool_size: 10
+  max_overflow: 20
+mabang:
+  enabled: true
+  base_url: https://gwapi.mabangerp.com
+  developer_id: ''  # TODO: 填入实际值（请勿提交真实凭据）
+  secret_key: ''  # TODO: 填入实际值（请勿提交真实凭据）
+  page_size: 100
+  rate_limit_per_minute: 300
+yuancang:
+  enabled: true
+  base_url: https://api.yc-client.anestcang.com
+  app_key: ''  # TODO: 填入实际值（请勿提交真实凭据）
+  app_secret: ''  # TODO: 填入实际值（请勿提交真实凭据）
+  bearer_token: ''
+  page_size: 100
+zto_ap:
+  enabled: true
+  base_url: https://openapi.blueorigin.cc
+  app_key: ''  # TODO: 填入实际值（请勿提交真实凭据）
+  app_secret: ''  # TODO: 填入实际值（请勿提交真实凭据）
+  supplier_code: SUP_ZTO_AP_01
+  owner_code: CS260375
+  page_size: 100
+  warehouses:
+  - MY01KL
+  - TH01BKK
+  - ID03TGR
+  return_excel_watch_dir: data/zto_return_imports
+locad:
+  enabled: true
+  base_url: https://dashboard.golocad.com
+  username: ''
+  password: ''
+  brand_id: 3106
+  connection_id: USMIL1235ID
+  supplier_code: SUP_LOCAD_01
+  supplier_name: Locad海外仓-Usmile
+  warehouses:
+  - '2740'
+  page_size: 100
+  timeout_seconds: 30
+scheduler:
+  enable_scheduler: false
+  sync_locad_return_orders:
+    enabled: true
+    cron: '*/15 * * * *'
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: 24.0
+    safety_buffer_seconds: 600
+  sync_inventory:
+    enabled: true
+    cron: 0 */2 * * *
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  sync_sku_master:
+    enabled: true
+    cron: 0 1 * * *
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  sync_target_product:
+    enabled: true
+    cron: 0 2 * * *
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  sync_warehouse_master:
+    enabled: true
+    cron: 0 3 * * *
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  sync_inventory_orders:
+    enabled: true
+    cron: 0 4 * * *
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  sync_return_orders:
+    enabled: true
+    cron: '*/8 * * * *'
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  sync_yuancang_return_orders:
+    enabled: true
+    cron: '*/6 * * * *'
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  sync_zto_return_orders:
+    enabled: true
+    cron: '*/15 * * * *'
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  compensate_promo_return_orders:
+    enabled: false
+    cron: '*/20 * * * *'
+    is_sku_storage: 0
+    is_clear_zero: 0
+    source: '201'
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  compensate_rules_return_orders:
+    enabled: true
+    cron: '*/9 * * * *'
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  inspection_rules_return_orders:
+    enabled: true
+    cron: '*/12 * * * *'
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  sync_mabang_orders:
+    enabled: true
+    cron: '*/5 * * * *'
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: 1.0
+    safety_buffer_seconds: 600
+  sync_mabang_fba_shipments:
+    enabled: true
+    cron: '*/13 * * * *'
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  sync_mabang_storage_logs:
+    enabled: true
+    cron: 30 */1 * * *
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  sync_yuancang_stock_logs:
+    enabled: true
+    cron: 45 */2 * * *
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  sync_mabang_fulfilled_shipments:
+    enabled: true
+    cron: 30 */2 * * *
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  audit_return_inspection_storage:
+    enabled: false
+    cron: 0 8 * * *
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  audit_mabang_return_storage:
+    enabled: false
+    cron: 0 9 * * *
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null
+  reconcile:
+    enabled: true
+    cron: 30 */2 * * *
+    is_sku_storage: 1
+    is_clear_zero: 1
+    source: null
+    max_chunk_hours: null
+    safety_buffer_seconds: null

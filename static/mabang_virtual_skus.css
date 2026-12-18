@@ -1,0 +1,29 @@
+#tab-mabang-virtual-sku { background: #fff; padding: 18px; border: 1px solid #e3e7ec; }
+.mvs-heading, .mvs-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.mvs-heading { padding-bottom: 14px; border-bottom: 1px solid #e3e7ec; }
+.mvs-heading h5 { font-size: 18px; margin: 0; }
+.mvs-filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; gap: 12px; padding: 16px 0; align-items: start; }
+.mvs-filters label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 5px; }
+.mvs-filters textarea { min-height: 62px; resize: vertical; }
+.mvs-filter-actions { align-self: end; }
+.mvs-icon { width: 32px; min-width: 32px; height: 31px; display: inline-flex; align-items: center; justify-content: center; padding: 4px; }
+.mvs-summary { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #e3e7ec; padding: 10px 0; font-size: 12px; color: #526171; }
+.mvs-table { overflow: auto; min-height: 240px; max-height: 640px; border-top: 1px solid #e3e7ec; border-bottom: 1px solid #e3e7ec; }
+.mvs-table table { min-width: 980px; font-size: 12px; }
+.mvs-table th { white-space: nowrap; padding: 10px 12px; position: sticky; top: 0; z-index: 1; }
+.mvs-table td { padding: 9px 12px; overflow-wrap: anywhere; }
+.mvs-table .mvs-code { width: 22%; min-width: 180px; }
+.mvs-table .mvs-name { width: 20%; min-width: 180px; }
+.mvs-table .mvs-date { min-width: 155px; font-variant-numeric: tabular-nums; }
+.mvs-footer { padding-top: 14px; }
+.mvs-page-summary { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+#mvs-page-size { width: 112px; flex-shrink: 0; }
+.mvs-footer nav { max-width: 100%; min-width: 0; }
+#mvs-pagination { flex-wrap: wrap; row-gap: 6px; }
+#mvs-pagination .page-link { min-width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center; font-variant-numeric: tabular-nums; }
+@media (max-width: 900px) { .mvs-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) {
+    #tab-mabang-virtual-sku { padding: 12px; }
+    .mvs-filters { grid-template-columns: minmax(0, 1fr); }
+    #mvs-pagination .page-link { min-width: 26px; padding-left: 5px; padding-right: 5px; }
+}

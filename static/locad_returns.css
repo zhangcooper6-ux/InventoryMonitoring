@@ -1,0 +1,54 @@
+#tab-locad-return-order { background: #fff; padding: 18px; border: 1px solid #e3e7ec; }
+.lr-heading, .lr-summary, .lr-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.lr-heading { padding-bottom: 16px; border-bottom: 1px solid #e3e7ec; }
+.lr-filters { display: grid; grid-template-columns: repeat(4, minmax(160px, 1fr)); gap: 12px; padding: 16px 0; }
+.lr-filters label, .lr-modal label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 5px; }
+.lr-keyword { grid-column: span 2; }
+.lr-keyword-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.lr-keyword-heading > span { white-space: nowrap; }
+.lr-keyword-controls { display: flex; align-items: stretch; gap: 6px; }
+.lr-keyword-controls > textarea { flex: 1; min-width: 0; }
+.lr-keyword-controls > button { flex-shrink: 0; white-space: nowrap; }
+.lr-filters textarea { min-height: 31px; height: 31px; resize: vertical; }
+.lr-filters .lr-keyword textarea { min-height: 62px; height: 62px; }
+.lr-icon { width: 32px; min-width: 32px; height: 31px; display: inline-flex; align-items: center; justify-content: center; padding: 4px; }
+.lr-summary { padding: 10px 0; border-top: 1px solid #e3e7ec; font-size: 12px; color: #526171; }
+.lr-orders { border-top: 1px solid #e3e7ec; border-bottom: 1px solid #e3e7ec; min-height: 220px; max-height: 640px; overflow: auto; }
+.lr-orders table { min-width: 1650px; font-size: 12px; }
+.lr-orders th { white-space: nowrap; padding: 10px 8px; }
+.lr-orders td { padding: 9px 8px; max-width: 240px; overflow-wrap: anywhere; }
+.lr-orders th:first-child, .lr-orders td:first-child { position: sticky; left: 0; min-width: 80px; background: #fff; z-index: 21; }
+.lr-orders th:last-child, .lr-orders td:last-child { position: sticky; right: 0; min-width: 54px; background: #fff; z-index: 21; }
+.lr-orders th:first-child, .lr-orders th:last-child { z-index: 22; background: #f8fafc; }
+.lr-orders .lr-date { min-width: 138px; font-variant-numeric: tabular-nums; }
+.lr-footer { padding-top: 14px; }
+.lr-page-summary { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.lr-footer nav { min-width: 0; max-width: 100%; }
+#lr-pagination { flex-wrap: wrap; row-gap: 6px; }
+#lr-pagination .page-link { min-width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center; font-variant-numeric: tabular-nums; }
+#lr-page-size { width: 112px; flex-shrink: 0; }
+.lr-job-watermark { border-top: 1px solid #e3e7ec; border-bottom: 1px solid #e3e7ec; padding: 10px 0; overflow-wrap: anywhere; }
+.lr-modal .modal-content { border-radius: 6px; }
+.lr-modal .modal-title { font-size: 17px; }
+.lr-download-progress { border-top: 1px solid #e3e7ec; padding-top: 14px; overflow-wrap: anywhere; }
+.lr-download-progress .progress { height: 8px; }
+.lr-download-progress .progress-bar { transition: width .3s; }
+.lr-download-counts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.lr-download-counts dt { color: #6c757d; font-weight: normal; font-size: 12px; }
+.lr-download-counts dd { margin: 3px 0 0; font-size: 19px; font-variant-numeric: tabular-nums; }
+.lr-detail-meta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 0 0 20px; }
+.lr-detail-meta dt { color: #6c757d; font-size: 12px; font-weight: normal; }
+.lr-detail-meta dd { font-size: 13px; margin: 4px 0 0; overflow-wrap: anywhere; }
+.lr-detail-table { min-width: 780px; font-size: 12px; }
+.lr-detail-table td { max-width: 330px; overflow-wrap: anywhere; }
+#lr-raw { max-height: 350px; overflow: auto; padding: 12px; background: #f6f8fa; font-size: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 900px) { .lr-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) {
+    #tab-locad-return-order { padding: 12px; }
+    .lr-filters { grid-template-columns: minmax(0, 1fr); }
+    .lr-keyword { grid-column: auto; }
+    .lr-heading > div { max-width: 100%; overflow-wrap: anywhere; }
+    .lr-detail-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .lr-summary > span { margin-left: 0 !important; }
+    #lr-pagination .page-link { min-width: 26px; padding-left: 5px; padding-right: 5px; }
+}

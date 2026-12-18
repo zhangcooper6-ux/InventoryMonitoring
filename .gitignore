@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temp
+*.log
+*.db
+.pytest_cache/
+
+# Local data & imported files
+data/*
+!data/zto_return_imports/
+data/zto_return_imports/*
+!data/zto_return_imports/.gitkeep
+*.xlsx
+*.csv
+
+# Secrets and local config (use config.example.yaml instead)
+config/config.yaml
+
+# Generated reports and screenshots
+output/
+static/20260910-154602.png
